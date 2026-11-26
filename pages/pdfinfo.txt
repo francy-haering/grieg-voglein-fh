@@ -1,0 +1,30 @@
+Title:           Grieg, Op. 43 No. 4 â€” source pages
+Subject:         PDF pages 9â€“10 extracted without cropping from IMSLP 28165; printed pages 42â€“43
+Creator:         pypdf 6.10.0
+Producer:        pypdf
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           2
+Encrypted:       no
+Page    1 size:  652 x 839 pts
+Page    1 rot:   0
+Page    2 size:  652 x 839 pts
+Page    2 rot:   0
+Page    1 MediaBox:      0.00     0.00   652.00   839.00
+Page    1 CropBox:       0.00     0.00   652.00   839.00
+Page    1 BleedBox:      0.00     0.00   652.00   839.00
+Page    1 TrimBox:       0.00     0.00   652.00   839.00
+Page    1 ArtBox:        0.00     0.00   652.00   839.00
+Page    2 MediaBox:      0.00     0.00   652.00   839.00
+Page    2 CropBox:       0.00     0.00   652.00   839.00
+Page    2 BleedBox:      0.00     0.00   652.00   839.00
+Page    2 TrimBox:       0.00     0.00   652.00   839.00
+Page    2 ArtBox:        0.00     0.00   652.00   839.00
+File size:       296379 bytes
+Optimized:       no
+PDF version:     1.3
