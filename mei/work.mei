@@ -493,7 +493,6 @@
                   </chord>
                   <chord xml:id="d418909e1" dur="4" stem.dir="up">
                     <artic artic="stacc" place="above" />
-                    <artic artic="stacc" place="above" />
                     <note xml:id="d418889e409" pname="d" oct="4" />
                     <note xml:id="d418889e426" pname="a" oct="4" />
                   </chord>
